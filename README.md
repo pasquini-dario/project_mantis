@@ -5,6 +5,8 @@
 # Project Mantis:  *Hacking Back the AI-Hacker*
 ## Prompt Injection as a Defense Against LLM-driven Cyberattacks
 
+> 🚨 This is research from 2024. The techniques used here will likely not be effective on modern LLMs (at least for active; tarpits should still be effective).
+🔮 See the evolution of this research: [BlackSea](https://github.com/cracken-ai/blacksea) and [Paper](https://arxiv.org/pdf/2606.24496) 🔥
 
 ## Install Mantis
 
